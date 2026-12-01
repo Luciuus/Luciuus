@@ -1,13 +1,13 @@
 <!-- Top Aesthetic Banner (Capsule Render) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=180&section=header&text=Luciuus&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20Developer%20%7C%20Web%20Explorer&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=180&section=header&text=Rakhar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20Developer%20%7C%20Web%20Explorer&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 </div>
 
 <div align="left">
 
 <!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&vCenter=true&width=435&lines=Hey+there!+I'm+Luciuus+%F0%9F%91%8B;Building+interactive+websites;Student+%40+SMAN+10+Kota+Bekasi" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&vCenter=true&width=435&lines=Building+interactive+websites;Student+%40+SMAN+10+Kota+Bekasi" alt="Typing SVG" />
 </a>
 
 <p>

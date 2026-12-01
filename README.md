@@ -1,25 +1,41 @@
-<h2>👋 Hey there! I'm Luciuus</h2> 
+<div align="start">
 
-### 👨🏻‍💻 &nbsp;About Me 
-💡 &nbsp;I like to explore how to make different kind of sites.\ 
-🎓 &nbsp;I'm currently studying at SMAN 10 Kota Bekasi.\ 
-🌱 &nbsp;I'm still learning more Frontend dev. 
+<div align="start">
 
-![](https://komarev.com/ghpvc/?username=Luciuus&label=PROFILE+VIEWS) 
+<!-- Animated Typing Header -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=Hey+there!+I'm+Luciuus+%F0%9F%91%8B;Frontend+Developer;Exploring+the+Web" alt="Typing SVG" />
+</a>
 
-### 🛠 &nbsp;Tech Stack 
-![C++](https://img.shields.io/badge/C++-00599C?logo=C%2B%2B&logoColor=white)
-![React](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge) 
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-
-### ⚙️ &nbsp;GitHub Analytics 
-<p align="left"> 
-<a href="https://github.com/Luciuus"> 
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Luciuus&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/> 
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Luciuus&layout=compact&langs_count=8&theme=algolia"/> 
-</a> 
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Luciuus&label=Profile+Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
 </p>
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🔭 **Currently exploring:** How to build different kinds of interactive websites.
+- 🎓 **Education:** Studying at **SMAN 10 Kota Bekasi**.
+- 🌱 **Focus:** Leveling up my **Frontend Development** skills.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,python,cpp" alt="Tech Stack Icons" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175em" src="https://streak-stats.demolab.com?user=Luciuus&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Luciuus&theme=tokyonight" alt="Top Languages" />
+</div>
